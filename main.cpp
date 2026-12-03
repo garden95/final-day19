@@ -21,7 +21,7 @@ int main() {
 
     team.push_back(Robot("alpha", 80));
     team.push_back(Robot("bravo", 45));
-    team.push_back(Robot("chalie", 60));
+    team.push_back(Robot("charlie", 60));
 
     int n;
     cin >> n;
